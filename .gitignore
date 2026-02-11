@@ -1,0 +1,4 @@
+.DS_Store
+# Only keep the logo, allow other images to be ignored if added in future
+*.png
+!logo.png

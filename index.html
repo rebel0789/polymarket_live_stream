@@ -1,0 +1,96 @@
+<!-- 
+    PROJECT: Polymarket Live Stream
+    AUTHOR: Polychads (@polychadsbot)
+    DESCRIPTION: Premium Real-time Trade Visualization
+    VERSION: 1.0.0
+    CREDITS: All rights reserved by Polychads.
+-->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polymarket Live Trade Stream | Real-Time Alpha by Polychads</title>
+    <meta name="author" content="Polychads">
+    <meta name="description"
+        content="⚡ The World's Fastest Polymarket Real-Time Trade Stream. High-speed alpha visualization, 24h volume tracking, and premium cyberpunk dashboard. Powered by Polychads.">
+    <meta name="keywords"
+        content="polymarket, trade stream, prediction markets, crypto trading, real-time data, polychads, alpha dashboard">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <header class="header">
+            <div class="logo-area">
+                <img src="logo.png" alt="Polymarket" class="logo-icon">
+                <h1>Polymarket <span class="highlight">Live</span></h1>
+                <span class="badge-community">Community Edition</span>
+            </div>
+            <div class="header-controls">
+                <a href="https://x.com/polychadsbot" target="_blank" class="social-badge">
+                    <svg class="social-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                        viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z">
+                        </path>
+                    </svg>
+                    <span>by <strong>@polychadsbot</strong></span>
+                </a>
+
+                <div class="stats-container">
+                    <div class="stat-item">
+                        <span class="stat-label">24h Vol</span>
+                        <span class="stat-value" id="stat-volume">$0.00</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Trades</span>
+                        <span class="stat-value" id="stat-trades">0</span>
+                    </div>
+                </div>
+                <div class="status-indicator">
+                    <div class="status-dot" id="status-dot"></div>
+                    <span id="status-text">Connecting...</span>
+                </div>
+            </div>
+        </header>
+
+        <main class="feed-container">
+            <div class="feed-header">
+                <div class="col-time">Time</div>
+                <div class="col-side">Side</div>
+                <div class="col-market">Market</div>
+                <div class="col-price">Price</div>
+                <div class="col-size">Size (Shares)</div>
+                <div class="col-value">Value ($)</div>
+            </div>
+            <div class="feed-list" id="feed-list">
+                <!-- Trade items will be injected here -->
+            </div>
+        </main>
+
+        <footer class="footer">
+            <div class="footer-left">
+                <span>&copy; 2026 Developed by <a href="https://x.com/polychadsbot" target="_blank">Polychads</a></span>
+            </div>
+            <div class="footer-center">
+                <span class="pulse">System Active</span>
+            </div>
+            <div class="footer-right">
+                <span class="brand-tag">POLYCHADS_CORE_V1</span>
+            </div>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
+
+</html>
